@@ -1,0 +1,25 @@
+## Interface: 16001
+## Title: Data |cff34c759v0.8.5|r
+## Notes-deDE: Die einzige Tür zwischen Spiel und Außenwelt für made-four-Addons: was sie senden (offen einsehbar, abschaltbar) und was sie bekommen – über die made four App oder als Text (Export/Import). /m4-data
+## Notes: The one door between the game and the outside for made four addons: what they send (open to see, switchable) and what they receive - through the made four app or as text (export / import). /m4-data
+## Author: fynix
+## Version: 0.8.5
+## SavedVariables: madefour_data_db
+## OptionalDeps: madefour-data-inbox
+## Category: made four
+## IconTexture: Interface\AddOns\madefour-data\media\logo
+
+core\Init.lua
+core\Locale.lua
+locale\deDE.lua
+core\Codec.lua
+core\Store.lua
+transport\App.lua
+transport\Text.lua
+ui\Text.lua
+ui\Export.lua
+ui\Consent.lua
+ui\Settings.lua
+core\Slash.lua
+# development only: the release removes dev\ and these lines
+dev\Perf.lua
